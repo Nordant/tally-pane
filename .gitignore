@@ -1,0 +1,8 @@
+# Your time records and settings
+/data/
+*.xlsx
+error-log.txt
+
+# Build output
+/src/bin/
+/src/obj/
